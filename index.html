@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Biblioteca virtual escolar para consultar y descargar materiales educativos.">
+  <title>Biblioteca Escolar | El Rincón del Saber</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header class="encabezado">
+    <a class="logo-biblioteca" href="#inicio" aria-label="Ir al inicio">
+      <span class="icono-logo" aria-hidden="true">📚</span>
+      <span><strong>Biblioteca Escolar</strong><small>EL RINCÓN DEL SABER</small></span>
+    </a>
+
+    <nav class="navegacion" aria-label="Navegación principal">
+      <a href="#inicio">Inicio</a>
+      <a href="#catalogo">Catálogo</a>
+      <a href="#acerca">Acerca de</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="bienvenida" id="inicio">
+      <div class="contenido-bienvenida">
+        <p class="subtitulo-bienvenida">BIBLIOTECA ESCOLAR</p>
+        <h1>Un mundo de conocimiento a tu alcance</h1>
+        <p>Explora nuestra colección de libros y materiales educativos. Aprende, consulta y descubre nuevos conocimientos.</p>
+        <a href="#catalogo" class="boton-explorar">Explorar catálogo <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="decoracion-bienvenida" aria-hidden="true">
+        <span>✦</span><span>📖</span><span>✧</span>
+      </div>
+    </section>
+
+    <section class="seccion-catalogo" id="catalogo">
+      <div class="encabezado-seccion">
+        <div>
+          <p class="etiqueta-seccion">DESCUBRE Y APRENDE</p>
+          <h2>Catálogo de libros</h2>
+          <p class="texto-seccion">Encuentra materiales por título, autor o categoría.</p>
+        </div>
+        <span class="sello-catalogo" aria-hidden="true">LECTURA<br>ABIERTA</span>
+      </div>
+
+      <label class="etiqueta-buscador" for="buscador">Buscar en la biblioteca</label>
+      <input type="search" id="buscador" placeholder="Ej. Álgebra, Matemáticas, autor..." autocomplete="off">
+
+      <div id="menu-categorias" class="menu-categorias" aria-label="Filtrar por categoría"></div>
+
+      <p id="mensaje-resultados" class="mensaje-resultados" aria-live="polite">Cargando catálogo...</p>
+      <div class="contenedor-libros" id="contenedor-libros"></div>
+
+      <section id="lector-libro" class="lector-libro" hidden>
+        <div class="cabecera-lector">
+          <div>
+            <p class="etiqueta-seccion">LECTOR DE DOCUMENTOS</p>
+            <h2 id="titulo-lector">Lectura del libro</h2>
+          </div>
+          <button type="button" id="cerrar-lector" class="boton-regresar">← Volver al catálogo</button>
+        </div>
+        <iframe id="visor-pdf" title="Visor de documentos" loading="lazy"></iframe>
+        <p class="nota-lector">Si el documento no aparece, comprueba que el archivo exista y que su formato sea compatible con el visor.</p>
+      </section>
+    </section>
+
+    <section class="acerca" id="acerca">
+      <div class="contenido-acerca">
+        <p class="etiqueta-seccion">NUESTRA BIBLIOTECA</p>
+        <h2>Acerca de nuestra biblioteca</h2>
+        <p>Nuestra biblioteca virtual es un espacio educativo creado para facilitar el acceso al conocimiento y promover el hábito de la lectura entre nuestra comunidad escolar.</p>
+        <p>Aquí podrás encontrar libros y materiales de consulta de diferentes áreas del conocimiento, disponibles para su lectura y descarga.</p>
+        <h3>Nuestro propósito</h3>
+        <p>Fomentar el aprendizaje autónomo, la investigación y el intercambio de conocimientos mediante el uso de recursos digitales.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie-pagina">
+    <div class="contenido-footer">
+      <div class="footer-info">
+        <h3>📚 Biblioteca Escolar</h3>
+        <p>Un espacio digital para aprender, consultar y compartir conocimientos.</p>
+      </div>
+      <div class="footer-creditos">
+        <h4>Proyecto educativo</h4>
+        <p>Desarrollado por la comunidad escolar.</p>
+      </div>
+    </div>
+    <div class="footer-final">
+      <p>© 2026 Biblioteca Escolar. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="js/catalogo.js"></script>
+</body>
+</html>
